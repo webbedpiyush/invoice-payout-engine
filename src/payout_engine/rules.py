@@ -130,6 +130,10 @@ def evaluate(doc: Document, ex: Extraction, erp: ERP, state: BatchState) -> Deci
     if doc.load_error or ex.error:
         run.check("readable", False, E, "EXTRACTION_FAILED", doc.load_error or ex.error or "")
         return finish()
+    type_conflict = [d for d in ex.disagreements if d.startswith("doc_type")]
+    if type_conflict:  # model and offline extractor disagree on what this document is
+        run.check("extractors_agree", False, E, "EXTRACTOR_DISAGREEMENT", "; ".join(type_conflict))
+        return finish()
     if ex.doc_type == DOC_NOT_INVOICE:
         run.check("is_invoice", False, R, "NOT_AN_INVOICE", ex.evidence.get("doc_type", ""))
         return finish()
