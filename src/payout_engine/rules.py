@@ -67,7 +67,7 @@ class BatchState:
     po_billed: dict[str, Decimal] = field(default_factory=dict)  # approved this run
     # (vendor, PO, total) -> (document_id, invoice number): catches copies whose
     # invoice number was mangled or missing, which the idempotency key can't see
-    fingerprints: dict[tuple, tuple[str, str | None]] = field(default_factory=dict)
+    fingerprints: dict[tuple, tuple[str, str | None, str | None]] = field(default_factory=dict)
 
 
 def idempotency_key(vendor_id: str, invoice_number: str) -> str:
@@ -119,7 +119,7 @@ def evaluate(doc: Document, ex: Extraction, erp: ERP, state: BatchState) -> Deci
         )
         state.doc_ids.add(doc.doc_id)
         if fingerprint and fingerprint not in state.fingerprints:
-            state.fingerprints[fingerprint] = (doc.doc_id, norm_invoice_no(ex.invoice_number))
+            state.fingerprints[fingerprint] = (doc.doc_id, norm_invoice_no(ex.invoice_number), ex.invoice_number)
         if key and key not in state.seen:
             state.seen[key] = rec
         if decision == Decision.AUTO_APPROVE and po:
@@ -214,7 +214,7 @@ def evaluate(doc: Document, ex: Extraction, erp: ERP, state: BatchState) -> Deci
         earlier = state.fingerprints.get(fingerprint)
         if earlier and earlier[0] != doc.doc_id and earlier[1] != norm_invoice_no(ex.invoice_number):
             run.check("no_similar_document_in_batch", False, E, "POSSIBLE_DUPLICATE",
-                      f"same vendor, PO and total as {earlier[0]} (invoice {earlier[1] or '?'} vs {ex.invoice_number or '?'})")
+                      f"same vendor, PO and total as {earlier[0]} (invoice {earlier[2] or '?'} vs {ex.invoice_number or '?'})")
 
     if po and ex.grand_total is not None:
         paid = sum((Decimal(str(p["amount"])) for p in erp.past_payouts if p.get("po_number") == po["po_number"]), Decimal(0))

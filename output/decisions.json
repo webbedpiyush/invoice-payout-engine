@@ -1,7 +1,7 @@
 {
   "run": {
-    "run_id": "0b8f2e65d5b4",
-    "generated_at": "2027-01-01T11:59:29+00:00",
+    "run_id": "3a707d4a1232",
+    "generated_at": "2027-01-01T12:06:02+00:00",
     "extractor": "offline-rules",
     "model": null,
     "documents": 18,
@@ -10,7 +10,7 @@
       "ESCALATE_TO_HUMAN": 5,
       "REJECT": 10
     },
-    "new_payouts": 3
+    "new_payouts": 0
   },
   "decisions": [
     {
@@ -218,6 +218,13 @@
           "evidence": "first occurrence in batch"
         },
         {
+          "name": "ledger_idempotent",
+          "passed": true,
+          "severity": "reject",
+          "reason_code": null,
+          "evidence": "same file already queued as PAYOUT-58C91910B032; no new payout"
+        },
+        {
           "name": "within_po_balance",
           "passed": true,
           "severity": "escalate",
@@ -282,7 +289,7 @@
       "po_number": "PO-2026-001",
       "payable_amount": 23600,
       "idempotency_key": "58c91910b03268b7a987d42021044ad4ea48ba09b598926bc80f7338d29801ad",
-      "ledger_action": "inserted"
+      "ledger_action": "already_in_ledger"
     },
     {
       "document_id": "02_cloudscale_gpu_ocr.json",
@@ -660,6 +667,13 @@
           "evidence": "first occurrence in batch"
         },
         {
+          "name": "ledger_idempotent",
+          "passed": true,
+          "severity": "reject",
+          "reason_code": null,
+          "evidence": "same file already queued as PAYOUT-C14D83090E53; no new payout"
+        },
+        {
           "name": "within_po_balance",
           "passed": true,
           "severity": "escalate",
@@ -714,7 +728,7 @@
       "po_number": "PO-2026-003",
       "payable_amount": 26560,
       "idempotency_key": "c14d83090e53212fb409e5a71a23364267acc926fe6b3e5cfe773a023bfa4995",
-      "ledger_action": "inserted"
+      "ledger_action": "already_in_ledger"
     },
     {
       "document_id": "04_bharat_cartons_fwd_email.txt",
@@ -2691,7 +2705,7 @@
           "passed": false,
           "severity": "escalate",
           "reason_code": "POSSIBLE_DUPLICATE",
-          "evidence": "same vendor, PO and total as 02_cloudscale_gpu_ocr.json (invoice CS20264410 vs CS-2026-4501)"
+          "evidence": "same vendor, PO and total as 02_cloudscale_gpu_ocr.json (invoice CS-2026-4410 vs CS-2026-4501)"
         },
         {
           "name": "within_po_balance",
@@ -3053,6 +3067,13 @@
           "evidence": "first occurrence in batch"
         },
         {
+          "name": "ledger_idempotent",
+          "passed": true,
+          "severity": "reject",
+          "reason_code": null,
+          "evidence": "same file already queued as PAYOUT-28C1C7F3C6B6; no new payout"
+        },
+        {
           "name": "within_po_balance",
           "passed": true,
           "severity": "escalate",
@@ -3109,7 +3130,7 @@
       "po_number": "PO-2026-010",
       "payable_amount": 37760,
       "idempotency_key": "28c1c7f3c6b6c09402b268fb98ba7860f2bb2de7dc9948071c132b4ed6a0b6ba",
-      "ledger_action": "inserted"
+      "ledger_action": "already_in_ledger"
     },
     {
       "document_id": "15_garbled_ocr_incomplete.json",
