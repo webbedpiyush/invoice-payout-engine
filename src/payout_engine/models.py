@@ -122,6 +122,8 @@ class DecisionRecord:
 # ---------------------------------------------------------------- helpers
 
 _AMOUNT_RE = re.compile(r"^-?\d+(?:\.\d+)?$")
+# Western 1,234,567 or Indian 12,34,567: groups of 2-3 digits, the last one exactly 3.
+_GROUPED_RE = re.compile(r"^-?\d{1,3}(?:,\d{2,3})*,\d{3}(?:\.\d+)?$")
 
 
 def parse_amount(raw: Any) -> Decimal | None:
@@ -135,7 +137,10 @@ def parse_amount(raw: Any) -> Decimal | None:
     s = str(raw).strip()
     s = re.sub(r"(?i)^(rs\.?|inr|usd|₹)\s*", "", s)
     s = re.sub(r"(?i)\s*(inr|usd)$", "", s)
-    s = s.replace(",", "").replace(" ", "")
+    s = s.replace(" ", "")
+    if "," in s and not _GROUPED_RE.match(s):
+        return None  # "11,8" is a fragment, not eleven-point-eight or 118
+    s = s.replace(",", "")
     if not _AMOUNT_RE.match(s):
         return None
     try:

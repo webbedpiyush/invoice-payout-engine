@@ -32,7 +32,8 @@ class Extractor(Protocol):
 
 
 CUR = r"(?:Rs\.?|INR|USD|₹)"
-NUM = r"(\d[\d,]*(?:\.\d+)?)(?![\d,]*%)"
+# Atomic: a number is read whole or not at all. "11,8??" must not shrink to "11".
+NUM = r"((?>\d(?:[\d,]*\d)?(?:\.\d+)?))(?![\d%?#*\w])"
 SKU = r"[A-Z0-9]+(?:-[A-Z0-9]+)+"
 
 NOT_INVOICE_MARKERS = re.compile(

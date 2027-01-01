@@ -16,7 +16,8 @@ def test_parse_amount_formats():
 
 
 def test_parse_amount_refuses_garbage():
-    for bad in ("[UNREADABLE]", "", "12,3a4", None, True, "1.2.3"):
+    assert parse_amount("1,01,000") == Decimal("101000")  # Indian grouping
+    for bad in ("[UNREADABLE]", "", "12,3a4", None, True, "1.2.3", "11,8", "1,2345", "16,000,"):
         assert parse_amount(bad) is None
 
 
