@@ -46,6 +46,7 @@ class LineItem:
     amount: Decimal | None = None
     sku: str | None = None
     quote: str | None = None
+    derived: list[str] = field(default_factory=list)  # values computed, not read
 
 
 # Fields the grounding step checks against the source text.
@@ -84,6 +85,7 @@ class Extraction:
     extractor: str = "none"
     model: str | None = None
     ungrounded: list[str] = field(default_factory=list)
+    ambiguous: list[str] = field(default_factory=list)  # fields with conflicting values
     error: str | None = None
 
 
