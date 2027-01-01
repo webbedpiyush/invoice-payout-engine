@@ -86,6 +86,7 @@ class Extraction:
     model: str | None = None
     ungrounded: list[str] = field(default_factory=list)
     ambiguous: list[str] = field(default_factory=list)  # fields with conflicting values
+    disagreements: list[str] = field(default_factory=list)  # LLM vs offline extractor
     error: str | None = None
 
 
