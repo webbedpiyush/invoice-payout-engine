@@ -134,10 +134,20 @@ def test_sku_not_on_po_rejected_even_if_description_matches():
 
 def test_po_balance_is_tracked_across_the_batch():
     st, e = BatchState(), erp()
-    # PO total is ₹1,18,000; each invoice is ₹47,200, so the third one overbills it
-    results = [decide(invoice_text(inv=f"ACM-00{i}", qty=40), e, st, name=f"{i}.txt") for i in range(1, 4)]
+    # PO total is ₹1,18,000: ₹47,200 + ₹48,380 fit, then ₹47,200 more overbills it
+    results = [decide(invoice_text(inv=f"ACM-00{i}", qty=q), e, st, name=f"{i}.txt") for i, q in ((1, 40), (2, 41), (3, 40))]
     assert [r.decision for r in results[:2]] == [A, A]
     assert results[2].decision == X and "PO_BALANCE_EXCEEDED" in results[2].reason_codes
+
+
+def test_same_vendor_po_and_total_under_a_new_number_goes_to_a_human():
+    # Deliberate cost of the content fingerprint: two genuinely separate invoices
+    # for the same amount on the same PO in one batch are escalated, not paid.
+    st, e = BatchState(), erp()
+    first = decide(invoice_text(inv="ACM-001"), e, st, name="a.txt")
+    second = decide(invoice_text(inv="ACM-002"), e, st, name="b.txt")
+    assert first.decision == A
+    assert second.decision == X and second.reason_codes == ["POSSIBLE_DUPLICATE"]
 
 
 # --------------------------------------------------------------- currency
