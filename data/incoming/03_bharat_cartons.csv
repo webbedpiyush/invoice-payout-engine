@@ -1,0 +1,2 @@
+invoice_no,vendor_name,po_number,currency,sku,description,qty,unit_price,gst_amount,grand_total,bank_account,ifsc
+BP-2026-0519,Bharat Packaging & Cartons,PO-2026-003,INR,BOX-5PLY,5-Ply Corrugated Cartons,500,45,4050,26560,550011223344,SBIN0004321

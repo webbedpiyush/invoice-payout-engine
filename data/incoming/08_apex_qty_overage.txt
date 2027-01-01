@@ -1,0 +1,10 @@
+From: billing@apexindustrial.in
+Subject: Invoice APX-2026-915 for PO-2026-005
+
+Vendor: Apex Industrial Supplies Pvt Ltd
+Invoice: APX-2026-915
+PO: PO-2026-005
+Items: 14 x 2-inch Industrial Ball Valve (VALVE-2IN) @ Rs 1,500 = Rs 21,000
+GST 18%: Rs 3,780
+Grand Total: Rs 24,780 INR
+Bank: 004501029384 | IFSC: HDFC0000123

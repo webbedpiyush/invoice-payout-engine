@@ -1,0 +1,23 @@
+From: billing@apexindustrial.in
+Subject: Tax Invoice APX-2026-901 against PO-2026-001
+
+Hi Finance team,
+Please find our invoice details below for the recent M8 bolts and washers delivery:
+
+Vendor: Apex Industrial Supplies Pvt Ltd (GSTIN: 29AABCA1234F1Z5)
+Invoice No: APX-2026-901
+Invoice Date: 2026-12-22
+PO Reference: PO-2026-001
+Currency: INR
+
+Line Items:
+- BOLT-M8 | Stainless M8 Bolts (Box of 100) | Qty: 20 | Rate: Rs 800 | Amount: Rs 16,000
+- WSHR-M8 | Spring Washers (Box of 100) | Qty: 10 | Rate: Rs 400 | Amount: Rs 4,000
+
+Subtotal: Rs 20,000
+GST (18%): Rs 3,600
+Grand Total: Rs 23,600
+
+Bank Details: A/C 004501029384 | IFSC: HDFC0000123
+Thanks,
+Ramesh, Apex Accounts

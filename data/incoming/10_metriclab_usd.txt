@@ -1,0 +1,10 @@
+From: billing@metriclab.us
+Subject: Invoice ML-8821 (USD)
+
+Vendor: MetricLab Analytics Inc
+Invoice: ML-8821
+PO: PO-2026-008
+1 x MetricLab Team Plan (Quarterly) = USD 450.00
+Tax: USD 0.00
+Total: USD 450.00
+Wire: US-8844221100 / SWIFT-CHASUS33

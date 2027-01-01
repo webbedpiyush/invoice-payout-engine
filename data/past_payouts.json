@@ -1,0 +1,11 @@
+[
+  {
+    "payout_id": "PAY-2026-8801",
+    "vendor_id": "VND-103",
+    "invoice_number": "BP-2026-0412",
+    "po_number": "PO-2026-006",
+    "amount": 21240,
+    "currency": "INR",
+    "paid_at": "2026-12-18T10:15:00Z"
+  }
+]

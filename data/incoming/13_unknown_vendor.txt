@@ -1,0 +1,8 @@
+From: invoices@shadyconsulting.xyz
+Subject: Consulting Retainer INV-007
+
+Vendor: Shady Consulting Services
+Invoice: SC-2026-007
+PO: PO-2026-999
+1 x Strategy Advisory = Rs 18,000 + GST Rs 3,240 = Rs 21,240 INR
+Bank: 123412341234 | IFSC: SBIN0000001

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.env
+# the working ledger database; the committed output/ run is exported JSON
+*.sqlite
+*.sqlite-journal

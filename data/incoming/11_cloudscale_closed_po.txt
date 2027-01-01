@@ -1,0 +1,8 @@
+From: billing@cloudscale.io
+Subject: Invoice CS-2026-4499 (PO-2026-009)
+
+Vendor: CloudScale Infra Solutions
+Invoice: CS-2026-4499
+PO: PO-2026-009
+1 x Archival Storage 1TB @ Rs 10,000 + GST Rs 1,800 = Rs 11,800 INR
+Bank: 918273645501 | IFSC: ICIC0000456

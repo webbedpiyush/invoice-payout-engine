@@ -1,0 +1,18 @@
+From: dispatch@apexindustrial.in
+Subject: Delivery Challan DC-2026-441 for PO-2026-001
+
+DELIVERY CHALLAN / PACKING SLIP
+*** NOT A TAX INVOICE — FOR GOODS RECEIPT ONLY ***
+
+Consignor: Apex Industrial Supplies Pvt Ltd (GSTIN: 29AABCA1234F1Z5)
+Challan No: DC-2026-441
+Date: 2026-12-21
+Reference PO: PO-2026-001
+
+Dispatched Goods:
+- BOLT-M8 | Stainless M8 Bolts (Box of 100) | Qty Dispatched: 20 Boxes
+- WSHR-M8 | Spring Washers (Box of 100) | Qty Dispatched: 10 Boxes
+
+LR / Waybill No: BLR-8829104
+Vehicle No: KA-01-MG-4920
+Note: Commercial Tax Invoice will follow separately from billing@apexindustrial.in. Do not remit payment against this challan.

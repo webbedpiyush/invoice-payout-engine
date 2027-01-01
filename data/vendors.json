@@ -1,0 +1,56 @@
+[
+  {
+    "vendor_id": "VND-101",
+    "name": "Apex Industrial Supplies Pvt Ltd",
+    "gstin": "29AABCA1234F1Z5",
+    "status": "active",
+    "bank_account": "004501029384",
+    "ifsc": "HDFC0000123",
+    "email_domain": "apexindustrial.in"
+  },
+  {
+    "vendor_id": "VND-102",
+    "name": "CloudScale Infra Solutions",
+    "gstin": "27AADCC5678K1Z2",
+    "status": "active",
+    "bank_account": "918273645501",
+    "ifsc": "ICIC0000456",
+    "email_domain": "cloudscale.io"
+  },
+  {
+    "vendor_id": "VND-103",
+    "name": "Bharat Packaging & Cartons",
+    "gstin": "29AAACB9988D1Z9",
+    "status": "active",
+    "bank_account": "550011223344",
+    "ifsc": "SBIN0004321",
+    "email_domain": "bharatpack.com"
+  },
+  {
+    "vendor_id": "VND-104",
+    "name": "SwiftFreight Logistics LLP",
+    "gstin": "27AAFFS3321M1Z1",
+    "status": "active",
+    "bank_account": "778899001122",
+    "ifsc": "UTIB0000789",
+    "email_domain": "swiftfreight.in"
+  },
+  {
+    "vendor_id": "VND-105",
+    "name": "NexGen Office Interiors",
+    "gstin": "29AABCN7741P1Z8",
+    "status": "suspended",
+    "bank_account": "334455667788",
+    "ifsc": "HDFC0000999",
+    "email_domain": "nexgeninteriors.in"
+  },
+  {
+    "vendor_id": "VND-106",
+    "name": "MetricLab Analytics Inc",
+    "gstin": null,
+    "status": "active",
+    "bank_account": "US-8844221100",
+    "ifsc": "SWIFT-CHASUS33",
+    "email_domain": "metriclab.us"
+  }
+]

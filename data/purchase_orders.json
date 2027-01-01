@@ -1,0 +1,133 @@
+[
+  {
+    "po_number": "PO-2026-001",
+    "vendor_id": "VND-101",
+    "status": "open",
+    "currency": "INR",
+    "gst_rate": 0.18,
+    "items": [
+      { "sku": "BOLT-M8", "description": "Stainless M8 Bolts (Box of 100)", "qty": 20, "unit_price": 800 },
+      { "sku": "WSHR-M8", "description": "Spring Washers (Box of 100)", "qty": 10, "unit_price": 400 }
+    ],
+    "subtotal": 20000,
+    "gst": 3600,
+    "total": 23600
+  },
+  {
+    "po_number": "PO-2026-002",
+    "vendor_id": "VND-102",
+    "status": "open",
+    "currency": "INR",
+    "gst_rate": 0.18,
+    "items": [
+      { "sku": "GPU-NODE-M", "description": "Dedicated Inference Node (Monthly)", "qty": 1, "unit_price": 65000 }
+    ],
+    "subtotal": 65000,
+    "gst": 11700,
+    "total": 76700
+  },
+  {
+    "po_number": "PO-2026-003",
+    "vendor_id": "VND-103",
+    "status": "open",
+    "currency": "INR",
+    "gst_rate": 0.18,
+    "items": [
+      { "sku": "BOX-5PLY", "description": "5-Ply Corrugated Cartons", "qty": 500, "unit_price": 45 }
+    ],
+    "subtotal": 22500,
+    "gst": 4050,
+    "total": 26550
+  },
+  {
+    "po_number": "PO-2026-004",
+    "vendor_id": "VND-104",
+    "status": "open",
+    "currency": "INR",
+    "gst_rate": 0.18,
+    "items": [
+      { "sku": "FRT-BLR-MUM", "description": "BLR to MUM Express Pallet Freight", "qty": 2, "unit_price": 12000 }
+    ],
+    "subtotal": 24000,
+    "gst": 4320,
+    "total": 28320
+  },
+  {
+    "po_number": "PO-2026-005",
+    "vendor_id": "VND-101",
+    "status": "open",
+    "currency": "INR",
+    "gst_rate": 0.18,
+    "items": [
+      { "sku": "VALVE-2IN", "description": "2-inch Industrial Ball Valve", "qty": 10, "unit_price": 1500 }
+    ],
+    "subtotal": 15000,
+    "gst": 2700,
+    "total": 17700
+  },
+  {
+    "po_number": "PO-2026-006",
+    "vendor_id": "VND-103",
+    "status": "open",
+    "currency": "INR",
+    "gst_rate": 0.18,
+    "items": [
+      { "sku": "TAPE-IND", "description": "Industrial Packing Tape (Pack of 24)", "qty": 30, "unit_price": 600 }
+    ],
+    "subtotal": 18000,
+    "gst": 3240,
+    "total": 21240
+  },
+  {
+    "po_number": "PO-2026-007",
+    "vendor_id": "VND-105",
+    "status": "open",
+    "currency": "INR",
+    "gst_rate": 0.18,
+    "items": [
+      { "sku": "CHAIR-ERG", "description": "Ergonomic Mesh Chair", "qty": 3, "unit_price": 9000 }
+    ],
+    "subtotal": 27000,
+    "gst": 4860,
+    "total": 31860
+  },
+  {
+    "po_number": "PO-2026-008",
+    "vendor_id": "VND-106",
+    "status": "open",
+    "currency": "USD",
+    "gst_rate": 0.0,
+    "items": [
+      { "sku": "SAAS-PRO", "description": "MetricLab Team Plan (Quarterly)", "qty": 1, "unit_price": 450 }
+    ],
+    "subtotal": 450,
+    "gst": 0,
+    "total": 450
+  },
+  {
+    "po_number": "PO-2026-009",
+    "vendor_id": "VND-102",
+    "status": "closed",
+    "currency": "INR",
+    "gst_rate": 0.18,
+    "items": [
+      { "sku": "STG-S3-1TB", "description": "Archival Storage 1TB", "qty": 1, "unit_price": 10000 }
+    ],
+    "subtotal": 10000,
+    "gst": 1800,
+    "total": 11800
+  },
+  {
+    "po_number": "PO-2026-010",
+    "vendor_id": "VND-104",
+    "status": "open",
+    "currency": "INR",
+    "gst_rate": 0.18,
+    "items": [
+      { "sku": "FRT-BLR-DEL", "description": "BLR to DEL Air Cargo", "qty": 1, "unit_price": 32000 }
+    ],
+    "subtotal": 32000,
+    "gst": 5760,
+    "total": 37760
+  }
+]
